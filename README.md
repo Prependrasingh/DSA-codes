@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Prependrasingh/DSA-codes/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Prependrasingh/DSA-codes/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Prependrasingh/DSA-codes/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/Prependrasingh/DSA-codes/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Prependrasingh/DSA-codes/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Prependrasingh/DSA-codes/tree/master/0287-find-the-duplicate-number) |
 | [0455-assign-cookies](https://github.com/Prependrasingh/DSA-codes/tree/master/0455-assign-cookies) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Prependrasingh/DSA-codes/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Prependrasingh/DSA-codes/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Prependrasingh/DSA-codes/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/Prependrasingh/DSA-codes/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/Prependrasingh/DSA-codes/tree/master/0424-longest-repeating-character-replacement) |
 | [1096-brace-expansion-ii](https://github.com/Prependrasingh/DSA-codes/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Prependrasingh/DSA-codes/tree/master/1202-smallest-string-with-swaps) |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Prependrasingh/DSA-codes/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/Prependrasingh/DSA-codes/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Prependrasingh/DSA-codes/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/Prependrasingh/DSA-codes/tree/master/0338-counting-bits) |
 | [0672-bulb-switcher-ii](https://github.com/Prependrasingh/DSA-codes/tree/master/0672-bulb-switcher-ii) |
@@ -363,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Prependrasingh/DSA-codes/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/Prependrasingh/DSA-codes/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Prependrasingh/DSA-codes/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/Prependrasingh/DSA-codes/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/Prependrasingh/DSA-codes/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Prependrasingh/DSA-codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/Prependrasingh/DSA-codes/tree/master/1096-brace-expansion-ii) |
@@ -534,6 +538,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Prependrasingh/DSA-codes/tree/master/0074-search-a-2d-matrix) |
+| [0268-missing-number](https://github.com/Prependrasingh/DSA-codes/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Prependrasingh/DSA-codes/tree/master/0287-find-the-duplicate-number) |
 | [1201-ugly-number-iii](https://github.com/Prependrasingh/DSA-codes/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Prependrasingh/DSA-codes/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -637,6 +642,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Prependrasingh/DSA-codes/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Prependrasingh/DSA-codes/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Prependrasingh/DSA-codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Prependrasingh/DSA-codes/tree/master/0486-predict-the-winner) |
